@@ -1,0 +1,79 @@
+body {
+  background-color: black;
+}
+.foodimg {
+  height: 70px;
+  width: 70px;
+}
+
+.recipe-container {
+  background: linear-gradient(135deg, rgb(84, 75, 104) 0%, rgb(139, 112, 30) 100%);
+  border-radius: 18px;
+  height: 300px;
+  box-shadow: 0 12px 30px rgba(118, 63, 29, 0.3);
+  width: 300px;
+  margin: 20px auto;
+  overflow: hidden;
+  border: 1px solid rgba(132, 171, 129, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.mainhead {
+  color: aqua;
+  text-align: center;
+  background-color: black;
+  height: 50px;
+  font-weight: 500;
+  font-size: 50px;
+}
+.Parent {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 100px;
+}
+.recipe-header {
+  background: linear-gradient(135deg, #12365e 0% #56db7a 100%);
+  color: red;
+  /* padding: 1rem;*/
+  text-align: center;
+}
+.recipe-header h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+}
+.recipe-header section {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.recipe-details {
+  padding: 1.5rem;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+.recipe-details p {
+  color: blue;
+
+  margin: 0.6rem 0;
+  font-size: 1rem;
+}
+.recipe-footer {
+  background-color: white;
+  padding: 1rem;
+  text-align: center;
+}
+.recipe-footer {
+  color: green;
+  background-color: burlywood;
+  font-style: italic;
+}
+.logo {
+  height: 150px;
+  width: 200px;
+}
+.style-p {
+  text-align: center;
+}
